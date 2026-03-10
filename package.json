@@ -1,0 +1,26 @@
+{
+  "name": "lab-05-creating-routes-and-middleware-in-express-js-arooj399",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AWT-SP25-CUI/lab-05-creating-routes-and-middleware-in-express-js-Arooj399.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AWT-SP25-CUI/lab-05-creating-routes-and-middleware-in-express-js-Arooj399/issues"
+  },
+  "homepage": "https://github.com/AWT-SP25-CUI/lab-05-creating-routes-and-middleware-in-express-js-Arooj399#readme",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1"
+  }
+}
